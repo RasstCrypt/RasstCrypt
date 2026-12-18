@@ -1,24 +1,95 @@
-# 💫 About Me:
-Freelancer<br>-<br>-<br>DevOps<br>Anything<br>Learn From Scratch<br>
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Chikal%20Anugrah&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Solidity%20Developer%20%7C%20Web3%20Builder&descAlignY=58&descSize=18" width="100%"/>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Cikalanugrah) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Rastcryptt) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Rastcrypt) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@Cikalanugrah7) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/RastCrypt) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@RastCrypt) 
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=8B5CF6&center=true&vCenter=true&width=620&lines=Building+smart+contracts+on+EVM+chains;NFT+staking+%26+DeFi+mechanics;3+years+in+crypto%2C+2+years+in+Solidity;Open+to+remote+Web3+roles" alt="Typing SVG"/>
+</a>
 
-# 💻 Tech Stack:
-![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Alibaba Cloud](https://img.shields.io/badge/AlibabaCloud-%23FF6701.svg?style=for-the-badge&logo=alibabacloud&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![OVH](https://img.shields.io/badge/ovh-%23123F6D.svg?style=for-the-badge&logo=ovh&logoColor=#123F6D) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![AZUREDEVOPS](https://img.shields.io/badge/azuredevops-0078D7.svg?style=for-the-badge&logo=azuredevops&logoColor=white&color=%230078D7)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=RasstCrypt&theme=onedark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=RasstCrypt&theme=onedark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=RasstCrypt&theme=onedark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<br/>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=RasstCrypt&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+[LinkedIn](https://linkedin.com/in/Rastcrypt)
+[X](https://x.com/RastCrypt)
+[Medium](https://medium.com/@Cikalanugrah7)
+[YouTube](https://youtube.com/@RastCrypt)
+[Instagram](https://instagram.com/Rastcryptt)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+Profile Views
 
-### 😂 Random Dev Meme
-<img src='https://randommeme-five.vercel.app/' style="height: 400px;"/>
+</div>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+👨‍💻 About Me
+Solidity developer from Indonesia 🇮🇩 with 3 years in the crypto space and 2 years writing smart contracts for EVM-compatible chains.
+
+🔐 I build DeFi & NFT mechanics: staking, yield farming, minting flows
+⛓️ Currently exploring zkSync and Layer 2 ecosystems
+🧩 I connect contracts to frontends with TypeScript + Web3.js
+💼 Open to remote Solidity / Web3 roles and freelance smart contract work
+⚡ Fun fact: I learn best by shipping, then breaking, then fixing
+🚀 Featured Projects
+<div align="center">
+
+<a href="https://github.com/RasstCrypt/NFTStaking">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=RasstCrypt&repo=NFTStaking&theme=tokyonight&hide_border=true" />
+</a>
+<a href="https://github.com/RasstCrypt/Zksync-NFT">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=RasstCrypt&repo=Zksync-NFT&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/RasstCrypt/CornStake">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=RasstCrypt&repo=CornStake&theme=tokyonight&hide_border=true" />
+</a>
+<a href="https://github.com/RasstCrypt/CryptFarm">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=RasstCrypt&repo=CryptFarm&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
+Project	What it does	Stack
+NFTStaking	Stake ERC-721 NFTs and earn ERC-20 rewards	Solidity
+CornStake	Staking dApp	TypeScript, Solidity
+CryptFarm	Yield farming dApp	TypeScript, Solidity
+Zksync-NFT	NFT minting on zkSync	TypeScript, Solidity
+🛠️ Tech Stack
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=solidity,ts,js,react,nextjs,nodejs,css,html,docker,git,github,vscode&perline=6" />
+
+<br/><br/>
+
+Solidity
+Web3.js
+Ethereum
+TypeScript
+JavaScript
+Docker
+
+</div>
+
+📊 GitHub Stats
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=RasstCrypt&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RasstCrypt&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact"/>
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=RasstCrypt&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=RasstCrypt&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+
+</div>
+
+<div align="center">
+
+🤝 Let's connect
+Open to remote Solidity / Web3 roles and freelance smart contract work.
+
+[Facebook](https://facebook.com/Cikalanugrah)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=110&section=footer" width="100%"/>
+
+</div>
+
