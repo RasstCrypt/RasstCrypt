@@ -69,12 +69,12 @@ Docker
 📊 GitHub Stats
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=RasstCrypt&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RasstCrypt&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=RasstCrypt&theme=tokyonight&hide_border=true&show_icons=true&cache_seconds=86400"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RasstCrypt&theme=tokyonight&hide_border=true&layout=compact&cache_seconds=86400"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=RasstCrypt&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com/?user=RasstCrypt&theme=tokyonight&hide_border=true"/>
 
 <br/>
 
